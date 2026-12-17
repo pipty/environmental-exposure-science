@@ -1,0 +1,15 @@
+---
+title: "Data catalogue"
+---
+
+| Source | Spatial / temporal support | Access and interpretation |
+|---|---|---|
+| [ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) | Global hourly; 0.25° CDS grid; 1940 onward | CDS account and terms; 2 m temperature and many other variables |
+| [ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land) | Global land hourly; 0.1° CDS grid; 1950 onward | CDS account and terms; point-series option available |
+| [BOM Climate Data Online](https://www.bom.gov.au/climate/cdo/about/cdo-faqs.shtml) | Station-specific records, Australian coverage | Observation period and completeness differ by site |
+| [Australian Gridded Climate Data](https://www.bom.gov.au/climate/maps/) | Daily Australian grids, ~0.05° | Verify exact dataset, vintage, dates and licence |
+| [DFO Global Flood Records v0.9.0](https://doi.org/10.5281/zenodo.19288171) | Global reported large flood events, 1985–2023 | Event areas; not a complete high-resolution inundation record. Repository metadata lists CC BY 4.0 and CC0; see dataset licence files for scope |
+| [Global Flood Database v1](https://developers.google.com/earth-engine/datasets/catalog/GLOBAL_FLOOD_DB_MODIS_EVENTS_V1) | 913 mapped events, 2000–2018; MODIS ~250 m information | Earth Engine access; CC BY-NC 4.0; review quality and permanent water bands |
+| [DEA Water Observations](https://knowledge.dea.ga.gov.au/data/product/dea-water-observations-landsat/) | Australia; Landsat 30 m; from 1986 | Wet / dry / invalid satellite observations; inspect product and access conditions |
+
+Before analysis, verify current versions, access conditions, coverage, coordinate systems, units, missing-data flags and restrictions directly with the provider. The [data manifest](https://github.com/pipty/environmental-exposure-science/blob/main/data/README.md) records the exact file used in the flood example.

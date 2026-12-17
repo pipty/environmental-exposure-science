@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this research resource when using it. Cite original datasets and publications separately."
+title: "Environmental Exposure Science"
+authors:
+  - family-names: Ye
+    given-names: Tingting
+version: 0.1.0
+date-released: 2026-12-17
+url: https://github.com/pipty/environmental-exposure-science
+license: CC-BY-4.0

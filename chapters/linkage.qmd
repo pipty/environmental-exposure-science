@@ -1,0 +1,24 @@
+---
+title: "Exposure assessment and cohort linkage"
+---
+
+A defensible linkage begins with a question, a target exposure and a clearly defined period. Residential histories can be linked to historical environmental information to study exposures in different life stages [@ryan2025].
+
+## A practical sequence
+
+1. Define the outcome date and exposure window before extraction.
+2. Establish valid residence intervals; check gaps, overlaps and geocoding quality.
+3. Select a product and document units, CRS, spatial support and temporal coverage.
+4. Match each residence and date to a grid cell, station or polygon using a specified rule.
+5. Aggregate over the intended window, weighting by time at each residence where appropriate.
+6. Report missing coverage, uncertainty and sensitivity analyses; assess confounding and selection bias for the research question.
+
+For example, an annual mean temperature might be computed from daily estimates for the valid residential locations, provided sufficient daily coverage is available. The outcome date, time zone and minimum coverage rule should be declared. A count of hot days answers a different question from a mean temperature.
+
+## Interpretation
+
+An outdoor grid value does not measure indoor temperature, activity or individual exposure. Station distance, elevation and changes in address can contribute to misclassification. Catalogue overlap may indicate a location lies in a broad affected region, but does not establish that a residence flooded. Missing satellite observations or incomplete address histories should not automatically be coded as no exposure.
+
+Use authorised infrastructure for residential addresses and participant-level linkage. Public examples on this site use no participant data.
+
+## References

@@ -1,0 +1,46 @@
+---
+title: "Environmental Exposure Science"
+subtitle: "A practical knowledge base for environmental health research"
+author: "Tingting Ye"
+page-layout: full
+---
+
+::: {.hero}
+**FROM PLACE AND TIME TO HEALTH RESEARCH**
+
+# Understanding environmental exposures
+
+Environmental datasets can help researchers examine how temperature, floods and other place-based conditions relate to health across the life course. This site brings together methods, data sources and reproducible examples for research and teaching.
+
+[Explore the foundations](chapters/foundations.qmd){.btn .btn-primary} [See the flood case study](chapters/flooding.qmd){.btn .btn-outline-light}
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4 .tile}
+### 01 · Geographic foundations
+Learn how points, polygons, grids, coordinate systems and resolution influence an analysis.
+
+[Explore GIS concepts →](chapters/foundations.qmd)
+:::
+::: {.g-col-12 .g-col-md-4 .tile}
+### 02 · Linkage and study design
+Connect residential histories with environmental conditions and define meaningful exposure windows.
+
+[Explore exposure linkage →](chapters/linkage.qmd)
+:::
+::: {.g-col-12 .g-col-md-4 .tile}
+### 03 · Data in practice
+Compare temperature products and work through an Australian flood-event catalogue example.
+
+[Explore temperature →](chapters/temperature.qmd)  
+[Explore flooding →](chapters/flooding.qmd)
+:::
+:::
+
+## Why link environmental information?
+
+A cohort can contain detailed health and individual information while historical environmental conditions are described by external observations or models. Linkage makes it possible to investigate exposures across places and life stages, subject to appropriate address histories, data coverage, temporal alignment and confidentiality [@ryan2025; @nuckols2004]. Assigned outdoor conditions remain a proxy for personal exposure.
+
+## A living research resource
+
+The first release focuses on geography, temperature and flooding. Source code, data provenance, references and the limitations of each example are recorded in the [repository](https://github.com/pipty/environmental-exposure-science). Future chapters can include air pollution, landscape-fire smoke, greenness and remote sensing.

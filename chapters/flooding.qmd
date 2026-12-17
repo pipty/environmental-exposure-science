@@ -1,0 +1,31 @@
+---
+title: "Flood events and exposure"
+---
+
+Flood-event catalogues, satellite-derived water maps and administrative impacts describe different constructs. The [DFO Global Flood Records v0.9.0](https://doi.org/10.5281/zenodo.19288171) includes large events from 1985–2023 [@dfo2026]. Event polygons indicate an approximate event area and are not household-level inundation footprints.
+
+## Australian event catalogue: a reproducible example
+
+The example selects records with `Australia` in the country field from the DFO GeoPackage; 152 records match. Cross-border events may be included. Counts use the event **start year**, and report records rather than independent floods, flooded homes or health outcomes. Catalogue selection, reporting practices and geographic coverage vary over time; the figure should not be interpreted as a trend in all flooding.
+
+![Australian DFO records by start year. Source: DFO Global Flood Records v0.9.0; analysis by Tingting Ye.](../figures/australia_flood_counts.svg)
+
+### Event 5494, December 2023
+
+Event 5494 is recorded for Australia from 13 to 18 December 2023. The figure shows its stored event polygon, without an underlying basemap. It is a geographic index of the reported event, not a remotely sensed water mask, local water depth or a precise boundary of damaged homes.
+
+![DFO event 5494 polygon in longitude and latitude. Source: DFO Global Flood Records v0.9.0.](../figures/dfo_5494.svg)
+
+The [processed event table](../data/processed/australia_events.csv), [download script](https://github.com/pipty/environmental-exposure-science/blob/main/scripts/download_floods.py) and [analysis script](https://github.com/pipty/environmental-exposure-science/blob/main/scripts/analyse_floods.py) make these figures reproducible. The input version and checksum are recorded in the [data manifest](https://github.com/pipty/environmental-exposure-science/blob/main/data/README.md).
+
+## Other sources
+
+The [Global Flood Database](https://developers.google.com/earth-engine/datasets/catalog/GLOBAL_FLOOD_DB_MODIS_EVENTS_V1) contains 913 selected, successfully mapped events in 2000–2018. Its MODIS-derived water observations have approximately 250 m information scale, although the Earth Engine band table also lists 30 m pixels; resampling is not evidence of 30 m flood detail. Check clouds, permanent water and observation frequency [@tellman2021].
+
+[DEA Water Observations](https://knowledge.dea.ga.gov.au/data/product/dea-water-observations-landsat/) provides Australian Landsat-based wet, dry and invalid observations. It is not a complete flood-event catalogue; revisit timing and quality flags matter.
+
+## Published research examples
+
+Yang et al. linked DFO events to daily mortality in 761 communities across 34 countries [@yang2023]. Wu et al. used an event-based flood index in a UK Biobank nested case-control study [@wu2024]. Their exposure definitions and outcomes should be understood in the context of each design; neither example establishes household inundation from a broad event boundary.
+
+## References

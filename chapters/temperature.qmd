@@ -1,0 +1,26 @@
+---
+title: "Temperature exposure"
+---
+
+Temperature can be measured at a station, estimated on a grid, or inferred from satellite-observed land surfaces. The intended construct matters: **2 m air temperature** is distinct from land-surface temperature and from indoor or personal exposure.
+
+## Product comparison
+
+| Product | Coverage and representation | Practical use and limitations |
+|---|---|---|
+| [ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) | Global hourly reanalysis; standard CDS atmospheric grid 0.25°; 1940 onward | Consistent international time series; check grid support and local accuracy |
+| [ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land) | Global land, hourly, distributed at 0.1°; 1950 onward | Finer distributed land grid; does not ensure better local performance |
+| [Bureau of Meteorology station observations](https://www.bom.gov.au/climate/cdo/about/cdo-faqs.shtml) | Australian point observations; coverage varies by station | A local comparison; evaluate completeness, station location and elevation |
+| [AGCD / AWAP](https://www.bom.gov.au/climate/maps/) | Australian gridded daily products, approximately 0.05° | Australian comparison; confirm product version, dates and variable definition |
+
+## From hourly values to an exposure
+
+For hourly temperature in Kelvin, convert using `°C = K − 273.15`. Choose local time or UTC consistently before forming daily values; for local days account for daylight-saving transitions and incomplete hours. Specify whether the outcome is daily mean, maximum, minimum, an extreme-day count or a longer-term mean. A finer grid is not automatically an independent validation dataset.
+
+[Miao et al.](https://doi.org/10.1016/j.envint.2021.107058) examined lifetime summer temperature and lung function in young adults using station-based estimates. The paper illustrates the importance of linking residential location, life stage and outcome timing [@miao2022].
+
+## Reproducible extraction: next stage
+
+The [CDS API guide](https://cds.climate.copernicus.eu/how-to-api) describes account setup and requests; [ERA5-Land point time series](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries) offers point-oriented access. Requests require a CDS account and applicable licence acceptance. A real temperature download, model comparison and associated graphics are not yet included in this release.
+
+## References
